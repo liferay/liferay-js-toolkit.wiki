@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 Metal.js based projects usually rely on Babel to transpile source files as well as performing some transformation steps that were needed for the bundler `1.x` to produce a valid artifact (basically wrapping project's code into AMD modules). 
 
 They sometimes use `metalsoy` too, to compile Soy templates into Javascript code (unless you are using JSX as your template format).
