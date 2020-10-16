@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 Since the introduction of the [create-jar](.npmbundlerrc-file-reference#create-jar) option in the bundler, the developer can write pure Javascript portlets that are bootstrapped by the [JS Portlet Extender](https://web.liferay.com/en/marketplace/-/mp/application/115542926) in the server.
 
 This document describes the _contract_ between the JS Portlet Extender and the portlet.
