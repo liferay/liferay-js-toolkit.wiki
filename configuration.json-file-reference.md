@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 This page describes the format used to describe configuration in `liferay-npm-bundler` projects.
 
 See [Configuring pure javascript projects](https://github.com/liferay/liferay-js-toolkit/wiki/Configuring-pure-javascript-projects#configuration) for more information on where this file is used.
