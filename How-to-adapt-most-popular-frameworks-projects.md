@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 Since [#347](https://github.com/liferay/liferay-js-toolkit/issues/347) a new
 effort has begun to support easy adaptation of mainstream frameworks' projects
 to Liferay JS Toolkit. Such feature lets you create JS projects with your
