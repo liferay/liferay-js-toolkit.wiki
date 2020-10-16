@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 As of [#164](https://github.com/liferay/liferay-js-toolkit/issues/164), `liferay-npm-bundler` can create full fledged OSGi bundles for you. OSGi bundle creation is activated when the [`create-jar`](.npmbundlerrc-file-reference#create-jar) option is given.
 
 Some of the features available to OSGi bundles require the [JS Portlet Extender](https://web.liferay.com/marketplace/-/mp/application/115542926) to be installed in the server and the [create-jar.features.js-extender](.npmbundlerrc-file-reference#create-jarfeaturesjs-extender) option of `.npmbundlerrc` to be active.
