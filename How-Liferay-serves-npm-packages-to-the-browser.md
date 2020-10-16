@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 Once you have deployed an OSGi bundle following the steps described in [[How to deploy npm packages to Liferay]], its modules are made available for consumption through canonical URLs.
 
 For instance, if you deploy the example OSGi bundle described [there](https://github.com/liferay/liferay-js-toolkit/wiki/How-to-deploy-npm-packages-to-Liferay#structure-of-osgi-bundles-containing-npm-packages) you will get the following URLs (one for each module):
