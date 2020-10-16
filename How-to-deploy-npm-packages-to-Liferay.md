@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 [Liferay](https://github.com/liferay/liferay-portal) comes with a builtin support for npm packages. The main goal of this support is to be able to use npm modules from inside portlets with the help of the [Liferay AMD Loader](https://github.com/liferay/liferay-amd-loader). This includes a standard npm based development workflow and a specific deployment-runtime workflow that allows sharing npm packages from different portlets and honors the semantic versioned dependencies found in `package.json` files.
 
 OSGi bundles containing npm packages must have a specific structure, described in the following section.
