@@ -1,3 +1,7 @@
+> :warning: The contents of this wiki have been migrated [to the `liferay/liferay-frontend-projects` monorepo](https://github.com/liferay/liferay-frontend-projects) and more specifically to the [to the `maintenance/projects/js-toolkit/docs` directory](https://github.com/liferay/liferay-frontend-projects/tree/master/maintenance/projects/js-toolkit/docs). Development and updates will continue there, and this repo will be archived (ie. switched to read-only mode).
+
+***
+
 You can leverage Liferay's `blade` tool to create an empty portlet. Please refer to [blade's documentation](<(https://dev.liferay.com/develop/tutorials/-/knowledge_base/7-0/blade-cli)>) for information on how to do it.
 
 Once you have created a portlet project, initialize a `package.json` file inside it by running `npm init` and begin using npm as you would do in a normal project.
